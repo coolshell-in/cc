@@ -1,5 +1,5 @@
 ---
-title: "1.1 品牌设计- 企业形象识别（详解）"
+title: "1.1 品牌设计- CI形象识别（详解）"
 date: 2020-06-08
 description:
 categories:
