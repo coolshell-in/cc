@@ -4,6 +4,13 @@ draft: true
 ---
 
 
+
+请读这个项目文档 /Users/atom.x/GitHub/Coolshell-in/cc/content/zh/docs/detox ，将其融入artstay的2个项目文件中，artstay非常重要的功能和业务之一是：数字排毒训练营和相关工具应用，通过线下的真实社交连接，帮助人回归现实社会，将科技、理性、禅修、精神修炼融合到artstay空间场域中。
+
+
+
+
+
 ## 《企业管理手册》
 
 [AiDocs《公司章程模板2026》](https://aidocx.ai/zh/blog/articles-of-association-template-2026)
